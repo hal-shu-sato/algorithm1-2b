@@ -33,3 +33,4 @@ jobs:
         env:
           HUSKY: 0
       - run: pnpm build
+      - uses: hal-shu-sato/actions/next-smoke@main
