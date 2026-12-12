@@ -22,7 +22,7 @@ dependencies:
         repo_id: 189476904
     'hal-shu-sato/actions@main':
         ref: 'main'
-        commit: 'sha1-287774b92d8256b44ce62e97d92c9cd02555baba'
+        commit: 'sha1-e3be542852a9ef2f852aa1e8994fbb84220075e6'
         owner_id: 28973861
         repo_id: 721982976
     'pnpm/action-setup@v6.1.1':
