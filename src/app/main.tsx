@@ -8,9 +8,9 @@ import {
   ButtonGroup,
   Col,
   Form,
-  type FormGroupProps,
   InputGroup,
   Row,
+  type FormGroupProps,
 } from 'react-bootstrap';
 
 import binSort from '@/sort-algorithm/bin';
