@@ -1,7 +1,6 @@
 'use client';
 
 import { useCallback, useState } from 'react';
-
 import {
   Accordion,
   Button,
@@ -24,7 +23,6 @@ import selectionSort from '@/sort-algorithm/selection';
 import shellSort from '@/sort-algorithm/shell';
 import SimpleSort from '@/sort-algorithm/simple';
 import swap from '@/sort-algorithm/swap';
-
 import Visualizer from './visualizer';
 
 /* main */
