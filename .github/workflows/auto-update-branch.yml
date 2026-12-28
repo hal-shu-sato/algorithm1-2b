@@ -1,0 +1,25 @@
+name: Auto-update branches
+
+on:
+  pull_request:
+    types: [auto_merge_enabled]
+    branches: [main]
+  # Dependabot auto-merge は GITHUB_TOKEN で auto-merge を有効にするので、auto_merge_enabled では起動しない。
+  workflow_run:
+    workflows: [Dependabot auto-merge]
+    types: [completed]
+  push:
+    branches: [main]
+  # GITHUB_TOKEN で有効にした auto-merge のマージでは push で動くワークフローが起動しないので、残った PR を1日1回更新する。
+  schedule:
+    - cron: 17 21 * * *
+
+permissions:
+  actions: write
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    uses: hal-shu-sato/actions/.github/workflows/auto-update-branch.yml@main
