@@ -10,9 +10,9 @@ on:
     types: [completed]
   push:
     branches: [main]
-  # GITHUB_TOKEN で有効にした auto-merge のマージでは push で動くワークフローが起動しないので、残った PR を週1回更新する。
+  # GITHUB_TOKEN で有効にした auto-merge のマージでは push で動くワークフローが起動しないので、残った PR を1日1回更新する。
   schedule:
-    - cron: 17 21 * * 0
+    - cron: 17 21 * * *
 
 permissions:
   actions: write
